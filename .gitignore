@@ -1,0 +1,9 @@
+build/
+out/
+en-out/
+managed_components/
+__pycache__/
+*.bin
+*.elf
+*.map
+*.log
